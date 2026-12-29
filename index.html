@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xgo Agent Memory Notebook v1000.0</title>
+<link rel="icon" type="image/webp" href="data:image/webp;base64,UklGRgwbAABXRUJQVlA4IAAbAADwdACdASoAAQABPmEskkekIiGjpVbZ8IAMCWVufrdlegxm+Pq/Vj5zAgfrD6Hpo/sG8F80PnX+kb/D77xvO3+FoNHUD8D9v9Az7a/vuMHgC/kX9M/0fDQ7h5hftJ9a/6/+D5LPs/7AX6tcgZQC/Vnq1f6P/y/2Xow+rPYM/YHrj+kd+4BI2XMN96m5ryHm3ZNZgHKA8wfCCIHiqtUBaeSn4gZXvfvXJkogO6RvJvqiZRDalmkqjLqRQ6t3YGZ58iGiLFTyEpCA+CUelrYeUReBOqWdbIyIKcq36asLlhaj3bA+FNY2rQMREuADXLUt2XcHAKr2vDxN/keSpTDPqEZ8kn7T+JPOmugdfRvgiPy1DR3i+qg7XvhRuBJcfsa89i/yp3H6g4W9Wp3ZSPYO77iRFHQI3bImm/YYvqKbiKV0Br0xla8zOToQ95JnjW8/z/KQgTYqcawOhTGrzH3L1w/lN8GQzOeeKlaa8bQScSPaWF5ys1I0a/mSWCKF0vTZmXeghHP3SSviEaNJMXai2kAYorl5brjrJcQxWvGlh9Rf3jEP3xz18DL4dc9rlAtMAbAm9b9Nmu5DWId7HXSXNAdJiQkANmB1RQovoX/H2lqA6TMVLxZTswGvtDNX/WDPemS22wF1Mgc1A/PlApmU/8wTj5nFbk1QuL/8qly0VZ6q9wywqaXzDt0AGYu7PLTOWL/4C9VHSQRDrcUqybNv2ll7d7pHsu7cxGCqFqMqF2xqJU7eX3lUrCgPKNTdJsHmhYO7eK954o//OzZSMziMgci//0L9gNggCpj89ddHEWLk6Erhoz6lP/Cp1G8VOSJvWg3VRH2P4iGd7YsuL9mvdD63JHDEXM5n4BHae5yy4efxN0jHC4GDiHFO8nRUTHMYjLmbNb8XrkSuavsDBAtSrEFx1aVZpaTlG6NE15h6zezBTZuu6d95dL5cEWUFwlOdX1LvDdLqKZ0vVykYnfFm4TAQ5zA93ZVyuPoFhQ5a6gfwtKFilNXuHzPKm88SzRX1xuJdPOf8dHY3pOU2SCKSM7OU635pEqm800MTj/zTZWwFQBgjZ9PVXFDxcBqQCzGsJ8nbTS1yVbZf3603u0VOurX9fJo4EaMYZqW5gDl5QlbfxghgogAUhTvrmzntdeacd6b5Irnaq9uHLYG3mdH2ywEN5X9pBJOc18ptBcBl0DAeq+67Egnv2ai7I1vOR8moBqHvP89dwwvw5I97tf8Qzg/LyYf/rRtSTfAfboGP2NYCgAD+/TZoM2G+GuXTrBQNjDahIYskZuu2Id16KCzgeJEWg84pzDgXo/2ENJ3riqmMvEigbVH4s7V9FfCW24obIwN3KGACxsvn5dIzXh8iNTgczJSG3IMsGNZPucfczPgpEgzIEKBmkbgC55TfhKb7p/D0yEkQ4XBdgmZzqeBopgTwolRW1tAmMuJxK7Ea9fseGHEZyjs+Hv+wxvW4kpebnCnEq/NZsUd5AYPyUDdcXnm/Ir98iBsiGJoe9rpmu9yU1o5g9q3Tg/zyzHjoD5oHnHwRUQ6xk8Fv43QHRpG8hsioVqOQ6dvzznZp+pmKhx67wzt3mc+uYp8ZWVKdt4OlQ7QKjGplGz4WpSnQATCELxK6MERYp0GZxkWD03I9HyD06s8gzpxAPqfPzZI5oUvOwRTkm5liUnFOSRwvj9SQ6gbfloYp13EKEb+40SXGQX2vJx5aghJIQs+lqXuXDWM6reK5B6xT/h8qJYlgM4DJ81P/GFsfMgA13GbOwlWqGtFxNylMUP3MrCmjA3Ut321weQIHDx99IHh8cuENilhqBLytgC2f+xlJp2ffcwrQ6o6w470V51AAUW1Svfw0GbZMwlkl/RndmqJgAw3BvrQRCQnR5aHoo6NK0lLkEn8319Uy6fb0e/lQ98NGEvJdDYlqOLNYo+yIb1HrFhT655F7uNz3eA3rQhjXMiR5AkCpY6r3Pb4A6QqWCvNS0YvbEbyCWaI1ZOid82mw1zBYCBTafAXcQOzw8AcyjvaUtFzvASgr5hhXX+DTUcTnKXGcdxJC4g3sHSuK7yvTCUTmPGXzKK9e1UB5nzGwN9WQOG+nzfxtwojZGhIbDavh/A/15s9zd+D3X8abWDKC2/ABigJrCuBYzpHAWraxNn15JoCzJmmX3zidzFqC0EboEbjvlXqUFOSbF+/LnY9NHiuvvA/b3I+tVDudUHeXOP+JkxZYlNCyilVp8v2fk4SvS4YV9aRcZojlYf5maPuGms8L4nu5ftfhrsGUIp9uquoSeuiS1M/R9GC5sHhmFctODijso3FxVX+kLdWsqvpNhtkXizje8JrrVF77ZL2o2rMiU57rpk2VUChxjzLAPTPvZhiCj0KA0wBj+cFd2AyN540Fo7SjItdJdu+QX6UZ2XBy3Sw9X/0EyFg8Ni5wez87Z9O5fNSuH386lO79Pw2z2jRRAHmKFWyIHyBqGjATSXtgWOLkV/35a7ZlJhXF10e1bUoTdUtRdOAT5ua8u+OSmQ6eTxpqStF9PkfyRfk3glHERx0PSn8EU/Ldl1U6M+F/xAqzjOO6rVg6Wqx4YBYYj2EF5Aui5O8jg78LEidfD31CmDIUAONFWBeI1QQ6W3suuWNVEDtSMoK8bKq+JFtZJcLwozc5pb4Im8VrMTx2g0ZuDIs4mGmODWru2T+0vW614f5wCFfUV+ZQ/OY5EnHtWettAZxr3pTHc56CAUHBkPAtKjTGhWcgChjCDAekoZg9GzmD8DEKd/NTRuHXJFEfQuha2EV8fUmqrvg8zBxA7sk/aQ/1/8f0xc58L6yhrg3Jn35CCVsMjlNnwWbNq6ViooE9dIfGJNx+JYgTozKE3VUC4UI1ftSNnujy7rHC0jG5R53ZnDMK0DKE2PjuouOn7MnR2RPYzTAQKgYLMWkX0a24BHoM5m54mZ7tE7br2fuzJTKrR7QSA9HaH4xpsAf+MsTnjHvVSU+zaUKMyLs5bFFhhqVHzEiEqkqfBL/rtqZ2507i5Ad4LEc9VmRy7MylzfAWt70t5COteHG9bCRbjLVz3A0wTgrLMld4qD0YTPAzqo7ivY6NLaHUvLZAGEAHxn1gX6+VII2YWQ9mJpTxSP9w9Gd/0KctSqX/1NX/ORqENBw5FYIZL7s2Xpn/DOuiKMgjBcg7J6U95tEPwWHgOuLTc6BkpKtmpuSUc4q1KA9Nb4WKHvjXGRgHMlQWpHpPX8+Y/EMba11bshHxtbJ7Azp9umjgFXMvD+SH2ursjLTS7u8pOZFPktfop9RoEcoXAyDxiRi7h33K4Z8olOiNEsBYWsR3XUUFuKIdVMhOZbWsNGu9gd8KECjRUI63JBg0D74o1WpfmHT1aV+zRLaolwhyauvqO7P/EYC15K1o8Pu1nD2G5TrLWph/D4mu+adrBei7fdHLfaCR1GXFwjyDeb36Ys9h/+JBVjUhZzN7hUVbmVelUWz4+rcWRUY58aXwvic9HL8XnQWsNmhj/yn9d6gPgutD3aIkdCKC6VO9ZYBqaGKr/4ZHGwb6jn6I4rGh0JPqWGrnU1PqPlk1Vx0cH75w+a4gMHA7gD5lPRAf184/trJip9NrJohD2GQEHJtjUvJx5kXZH9XW0julXFl82qbpWtKBVvdard4j9z72vw89aLyP1RlnXMDN+gCEnxvB7WD/FBlXOsKh/8e3xdT5Q43fptV2mT3uY40nw5SHoMt0wSug8aVPWwe+UQmqqnsOkZAm9RL7s74YkrEj6j2Ty7Uf5uvtdhiahZHAX8teSz8jbpgN1jJbmM1HtVzOjyGhXjaNEfhU/VgdioEg4d+VVR+DhSTSm/TB5okKn/JarUIAPSO5wey4X/sQmtvO0hM2RoFq3Z2P+7eugA/n/Zc/LcPR9WTi6wIf5FxFyF4r1aI3lV8xC4/lNkDl0vEejuDAJ2FQu5zwq4NBskheC/Asi89yJtRBioI4GwWwUHV9qdBUR5ksmjnJ0nOzK4rxfhCTNR7X/UUHkVVHDGaoT/yzxCD3WHZCH4MX3v6AfFVOUvGvBP6iSoQveatzI5mRMMGQ4wLd0ODOWbrRP3K5jwC7Nu3TtksTqQb3h++pSUfivOCx6DFkM9ZqyyTRK8jAfyQno7RR8ssZMwZMxk/APgkDw6f/AmXhahsjAg7K0KNINGFGS7YzT1PJbKatv3bNYqbLR77vT1+mSelBZU4H2lDWkk7doITBkLJLBvuTDxtw4R+7hphbyV+ElHjaGKgdihu+l3P9sQ/6YYsJLaRKQtFOZcJKaMQR2WjC+Qn0uNotHJ5zbUOW9viqh4zxXGwbPuC8lMVQqSy4kAsMPNw7G9Heu2lsbcLO34PRBMvZ3QkASK4x/JTty0Yu00jiBwNJ068sLYRegqWtmj+BKcdOojDJmqgVUAoL+zF5VqedubXVRwa5qpfF5hGams7UgeIGRDotpVSkbKszXHfcC7JCFusqN43az1KfVAIj92mgbM03qPNSPgi1fQQ3KKGprkHWQYGXTDTR0HEx7TSCM91zbzyfA2fHMeqDl16fuvyteZHCbHuQplJazXkX+2Zyk38G7oEGw6Fw4H911UUn5Boz99kH5MOp3xL67tvokQvh5fT4Ijuf2Y81RnJm62pk+YerFhQI7hxxzkKZawX6t0PkIj8Utu+jwxS36KxZkaPyjVQKgyw2GKGcxGGDP353hFPbF5cxrJqzMuyD8raPCif1omD2aPGl8ThVSwn8geRC+K18o7P1wjcvYryGNdROJjvCGx5sIMzRpayCx5htsrwYGRZPFMyT62FeV6BmWnIdWnHYWnu/x2zfu37UcydhKmQ7C9tAzmr7DMOS9fJ4f0sN/H/GrIPHYSy5XBLfTnpOK8JgXK1FA+v9DX/NDtIgGPEbGwQ88D0waCNJ8n8D4HZ7+OIm5KnGNkBnLJTZQ1U0SblEhANjAy7TmCytIn225bS1V5mu7wwwIdUaPyymh22CwAVDDBYZ1Yi04C1M+8i1YwhLgbRoQFEjSEgjqsJPmmMCDZozeGS8qq4Zh9A8YjltX3GIcOUUbBSh35pb7bsWvvsMPT3/I0xGYdLDQ5XtmeNsaM/9GgsODMsM+A/VLRqbd4BqptOdOA4EsNMzIBVNG2DXYpIWrG2HvOa9wwYpzIp/ee1Op1e7CrmYa/Bc0w4Rkawa1mCUZRNGa7JPwPLtsXNsP92JZZmJkt1JMm4MDHh8DTaHzfGQAslMnHFU/ykEbzb0uFFHntb+CXK19ysA6VfKjaxvywkEIV+isHNxD6Ei7WkMMu6RCR/2TWwFhumMyBCtriBdclocgVhdmkZ0HiOfHrAGcd6pHyc/yLMzjADDWJdVWPRmE5MSTPTfXMpkSvUVZN/QqHI4O20ccj/tZtgUqJj8yFvrraTezSjUqtZwmRIHpTAkYFKit3m+0HbHkYmZPz4+iEJlbxDus0KXSa6zqc2RWqjCDgcg5EXgexWGzk+nZUcBljf69nRf1YOxOwcCNUAeDWk8QuiS8TskjuuaLQGxb9QZKWEVbdaqvLo5qe6lz7Itp373Nv+h+8OVhuESii1AmFGi0u74c9AcL1HVWJZiSniZH+AagjIYVQB7ahNFFZbeCiZfYpx/wcrotlRDqWUdHyszlz958m/2rQvbGP+pvDMuT2w55B89F0KiLCOj2h3c0dlc+NOm2k/CccBShIDl1WgKM5mAbXVTAWmgHZFSewzGPAd/sIsTpOzDlDBSxeHs/mESFbRG9ceML3o52bS6b2TL/BSev4CMCxt0Mi2hfI099HtAAUFegKqrGQ95hJF+6T6/RkPVQ0sLV9fqZBOhNfeoaYCBEu6Utg09cAAcDt25hlqjfakJcKvAnLLX3ad6W1krNDNKaI2+Lko7KhYTt6AEwhPpOq1XHpX1HEV4NFkkDd7RFy6sbLr/NFjaq2rldO4XX6c8mHkRLM1ZKPHdBG7Tbe8BdtpIgYUeFTgSUDDaj/3IXJ5Tauh6fnI5szWL2en+gThU2aLBoMjZcVJoP82eHKgs/yUfGlEZZJ5y6j5Q+xSUxhdyPn9+CBZnTDn7CZPujdQTXp/5Jk1KfwznVY6DGy4EV7oC7rhmsPWfQfkcpZEfEHSoK4TtdIqWzVwcDEIAGciC280+g1W3iJYfP4a5FUoSFcIX5G3cTctCD3ChFF3vSb89cpN1ED1h9bPFb+XbNFB3R4AqHXFSvIa1NgmP80MCPL54TNZaiCqHYB6VQA25MEUa9K3K+barcM5sL02VfeHluI5HjhTsfmi1L+4KTNk8zFkGFzcwu+W0udI3Cf+AYR0Aw3a5SP2afmbW0uYQELnilW0RIkBc1rMhOGlFVsOLhqvDt7Ku+oKTUyUrm4ETRXhWLKp3tVfotXtpsafrOmbqmlPrHWkJResVr8NlccaAOjWp8a/jt6ie9OUOmydnSj0j2AaiexCiLTd4Mxn2RJRH3knST9GuL0FTHsLJ5RS3cvGqJRA2jSQfRR6htWdyykZPEOyxY9uk/uuZZvKsBoH5hTFRKKRWQp4Vz7hr/aVmJgea9PxE69Bg29bkKm6eiug/FBseUujWBSlBUqbIw+arQhtFIWzWXX5RBgzlg+isoclQRGD/dYJCqO/XugFVsEz1ZhbQ62aJTaHAUVrRmFgD0Lopt+eJBLGdHqvOKG5jHyQunvbC91ZP8xZY5DT0WQoD1scumcEJhPmQDDFW7vGhlXVggUpDCYYPN/bm6dI47EbQw2dnd+kfeIGh2wtti6BDyujePDMRkdVow9TJxTzk+PXiYaDXiBUTCm3uXvqXDOE6sxzYfbxZmtXCap61FIu40mhXJw3tDJyj2hckxQ/1X0fFEHBVapX9EaqvxOyqLgE7ktWcVwGlxDbuYZJBDMW/mGdpDZ6hv1yiWM78YVEW5ZAamYqfAy9h7gfU7GJ+m1ahtgjYNb2mDSlcTQtDqw468GAeURN3HkuGnFgW48c6F4WbOJlYx5cEQC+Sp6OMXtZi5ZYCh7mCE5mMPuFXckgVfOy0tWPrk9sjP2vpvtgolbfTs3KZcm3ncjU3YgYYaZztEvyU1p/rHbDjkVzA9/nt4fTwmRSmo3U+aWcoSQR4LmWtsnqqnoH0RkcGj+4FmmC+bL/wd+nJ5modwzpK44fnzfK7XQwqc23nf/jElDXHisFWn1Xac9Ygeto5yW3NQtPT4byYlRLyy7zJDNnhmNgQTnQCaD6VXWRbX37MLlAiBb3sXWUE54LkMwHdHOts558Hv9a3+GxOhXYiB8cwJ58EHL2uA7UMQy5ReXOZoekU6nmBlu0FsNU0JtjeVnBsZuRGFMaDusgS1xV30/dPzARMhhXWIYqjZ+XAOB8v2n8jL2z1nFPNLPJKzg7xJ+GirttQp5XOih1JwJj9XExCpwQiVi0b+/W8N/wrDFFCFe5KzRpnc1Qdszd0qnU0HIiglDOBiT/o+09kBLRGmhydivC1OwmFimaPwgRhWQxkYGPVi5adTcMNz0lug1tBH9owQMRnBlbMoUR6R16NcS+iH4zxLMbi+ADglKqQw0drEeKLnrJ94fJI/tiID0EhPWPx7ySsYScKIrHDYe1yBM7Odwyv8boI6oSIx/Ts2v/6XPhf1+6+xyb5DJTf5S/TGczVIYrxXFupy6EX8TRLSGXfKNeLApcBD1/3N6FZhw2y3cXBDrmdbNEMMhMg4AbQSLmljTAzmI+SkNun/O0utcG50kH3ivCqdmpZcFKr4G9MLRvQGLfurirDB4KmQ7LWCyE0llHEsWy++kA2WDtp2rHXkZgMPFvkQbCFtAlbDtK5Mnf505hvyGGp/NywEA28QJnnJp2PVU085Fhfy3/+kba0GGN/2oxz+SD0s+EFs1mGUIKbl8EcNzih0rPnokFkcWt95CMHIByUwbQauqzIKQ4ZJDYMLsvSpWjZkIvuXNGpcXwat63vkMceytCgRAoSp0zw60sX7tOyRj4shDqDIWb4ZAVYs6SOY8xgvxZQYZj3G20ltsLJ2BcjxF6Xl6W+p1GJkpOjtWSjnzRXWHPrqpZKbXpbMhJKzlANjGFhVBUbM/fRu9OREBct0DvH+Dw8VRfJdR3RFctoaXl7IZYH0WatjK3UlLFbeC9P+Ng73+ijcTg3KsYYHRmUHwwG+6GvnJ4uXxL9/B9ZedOjSLlWJzTzGBYhgzE37B3equLvcHI2h18rO4lwT/gIe/4YNPR513ohBUeLTMFhHfdePvj3OwUvDlC42o4b1v3KdG1DXfLqaqseprLWtZDf7durIuhkD8+hcPIUjwBkiRNtzJBpcCy+Xe2WVugPiVPKu3Ocn/HlqE1BkHAjSZnKpNzWr/x0QFzQgn3pEulHsCpAoVQ8akvqcEwKaa2Gx/iIO3h4Nd2c7xJDwugAUtYxZnu3xgD3fAO6UA26C04cJAndT81gIbraJgrrGFR+FCl5/nKCqGFxPAMnuOM20kPg84z5QLcrHBQXcgmx4H/sHvzZp0S5+1vWQ/FEcrfg62VzwELz2qvkXDKgGNvrJo69e0OxJLWRY5yT63ZgQ16+b4cDvLvcuxpszHcElfBvITP+hoMYYNFFQlSZaEUUGYjSVpJpLwRHCTmUhvhtgYTiL6Llp+5NFC0Ech9gG9qZBpk4zB88LtMhlktscHcF18Z7aTZG6HTs4z7h/0wGNhYhXZ1kKerA68XcpqRK+kZE274ulky0nhGX7GNHZAy8nyja/g+A+wmX5hwXCS7gGFBUWq9TjD98VhRbklqoTcUX/brogUlI5SK2VGHFhtXaDgumGiLqt15nZXSLht/JvvySGapoYooC7toiuGkPujlkQ2xItG+1r0U7+ThHUJSzpGT6M+Qsasm1Q0opYPcknB0vA1z9FlNN9AFki9FJYHhIVVlkKccZjiILni+J4UwxxwWQLLsyRzAwJpaHyq3XRKrctnvCiIQNw5YBLGcPMbnE97HyaUzKoceRXJCLm91B/c8OxAKFfca5X7yD+rqMzt5hSC64JyTJsGJ6+BQn8Kl8tteCRRxg3mjwkim9hd5TYT6NxyWs3yql8SoOk6dUOWbtK2jOqJtLnKqwB3FDoTuHKDirsF4fYlzUM54e3JDdzoshp3gxNH+TSO5X2eZzJHDeNewwvoABq5ykNtLbrnBHq8b0fkcT8zLLlF1HlC4PBRYLCXGNarzQeQDFaAAEIwknFSuqQFWNNOPLR6E5p2C7QinIZ9xIhsG8iE9jGi6DhwQ643hMgVFenlcr4t4sHP20gG9UjbzOT5QAAAA=">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#050b14;color:#f8fbff;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15.5px;font-weight:500;line-height:1.55;letter-spacing:.015em}
+@media(max-width:640px){body{font-size:15px}}
+body{display:flex;min-height:100vh;background:radial-gradient(900px 500px at 80% -10%,rgba(124,58,237,.28),transparent 60%),radial-gradient(700px 420px at 0% 110%,rgba(34,211,238,.18),transparent 60%),#050b14}
+.rail{position:sticky;top:0;height:100vh;width:68px;flex:0 0 68px;background:rgba(3,12,24,.92);border-right:1px solid rgba(103,232,249,.35);display:flex;flex-direction:column;align-items:center;padding:10px 6px;gap:9px;overflow-y:auto;perspective:520px}
+.rail button{position:relative;width:52px;min-height:56px;color:#eaf6ff;font-size:11.5px;font-weight:700;line-height:1.2;text-shadow:0 1px 3px rgba(0,0,10,.9);background:radial-gradient(1.5px 1.5px at 18% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 30%,#bae6fd 50%,transparent 51%),radial-gradient(1.2px 1.2px at 62% 78%,#f0abfc 50%,transparent 51%),linear-gradient(145deg,rgba(168,85,247,.42),rgba(34,211,238,.28) 45%,rgba(3,12,24,.96));border:1px solid rgba(103,232,249,.65);border-radius:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(2,8,16,.85),0 4px 0 rgba(2,10,18,.95),0 9px 16px rgba(0,0,0,.5);transform-style:preserve-3d;transition:transform .22s cubic-bezier(.2,1.65,.35,1),box-shadow .22s;animation:railPopIn .48s cubic-bezier(.2,1.65,.35,1) backwards;cursor:pointer;padding:6px 2px}
+.rail button:hover,.rail button:focus-visible{transform:translateY(-3px) rotateX(7deg) rotateY(-7deg) scale(1.06);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 6px 0 rgba(2,10,18,.95),0 14px 22px rgba(0,0,0,.55),0 0 22px rgba(168,85,247,.65)}
+.rail button.active{color:#fff;border-color:#fbbf24;transform:translateY(-2px) scale(1.04);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 5px 0 rgba(2,10,18,.95),0 12px 20px rgba(0,0,0,.55),0 0 18px rgba(251,191,36,.55)}
+@keyframes railPopIn{from{opacity:0;transform:translateY(12px) rotateX(-50deg) scale(.8)}60%{opacity:1;transform:translateY(-4px) rotateX(8deg) scale(1.07)}to{opacity:1;transform:none}}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #7ee2a8;outline-offset:2px}
+main{flex:1;min-width:0;max-width:880px;margin:0 auto;padding:18px 16px 48px}
+header{position:relative;overflow:hidden;isolation:isolate;padding:26px 10px 18px;text-align:center}
+.xgo-watermark{position:absolute;left:50%;top:50%;width:clamp(250px,68vw,390px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;opacity:.30;transform:translate(-50%,-50%) perspective(700px) rotateX(12deg) rotateY(-14deg);filter:drop-shadow(0 24px 34px rgba(0,0,0,.65)) drop-shadow(0 0 26px rgba(34,211,238,.55));-webkit-mask-image:radial-gradient(circle,#000 55%,transparent 72%);mask-image:radial-gradient(circle,#000 55%,transparent 72%);pointer-events:none;z-index:0;animation:xgoFloat 8s ease-in-out infinite}
+@media(max-width:640px){.xgo-watermark{width:min(330px,86vw);opacity:.27}}
+@keyframes xgoFloat{0%,100%{transform:translate(-50%,-52%) perspective(700px) rotateX(12deg) rotateY(-14deg)}50%{transform:translate(-50%,-47%) perspective(700px) rotateX(8deg) rotateY(-6deg) scale(1.03)}}
+header>*{position:relative;z-index:2}
+h1{font-size:30px;line-height:1.15;margin:6px 0;text-shadow:0 3px 14px rgba(0,0,0,.9),0 0 22px rgba(34,211,238,.35)}
+h2{font-size:21px;margin:0 0 10px}h3{margin:16px 0 6px}
+.sub{color:#c7d8ea}.badge{display:inline-block;background:rgba(14,42,67,.9);border:1px solid rgba(103,232,249,.45);border-radius:999px;padding:4px 10px;margin:3px 4px 3px 0;font-size:13px}
+section{display:none;background:rgba(6,18,32,.92);border:1px solid rgba(103,232,249,.32);border-radius:16px;padding:16px;margin-top:16px}
+section.active{display:block}
+label{display:block;margin:12px 0 5px;color:#dff2ff;font-weight:650}
+input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(103,232,249,.45);background:#04101e;color:#f8fbff;font:inherit}
+textarea{min-height:120px;resize:vertical}textarea.tall{min-height:220px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px}
+.btn{background:linear-gradient(145deg,#22d3ee,#7c3aed);color:#fff;border:0;border-radius:12px;padding:12px 16px;font-weight:800;cursor:pointer;margin:10px 8px 0 0;font:inherit}
+.btn.secondary{background:#0e2a43;color:#eaf6ff;border:1px solid rgba(103,232,249,.5)}
+.btn.danger{background:#5c1e1e;color:#ffe8e8;border:1px solid #a33}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.card{background:rgba(10,32,52,.92);border:1px solid rgba(103,232,249,.3);border-radius:14px;padding:14px;margin:12px 0;overflow-wrap:anywhere}
+.warn{background:rgba(58,42,8,.55);border:1px solid #a97c12;border-radius:14px;padding:12px 14px;margin:12px 0}
+.dangerbox{background:rgba(70,16,16,.6);border:1px solid #c0392b;border-radius:14px;padding:12px 14px;margin:12px 0}
+.okbox{background:rgba(8,47,32,.55);border:1px solid #1f7a4d;border-radius:14px;padding:12px 14px;margin:12px 0}
+.muted{color:#a9c2d8}.small{font-size:13.5px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.statbox{flex:1;min-width:110px;background:#04101e;border:1px solid rgba(103,232,249,.3);border-radius:12px;padding:10px}.stat{font-size:24px;font-weight:800}
+.tag{display:inline-block;background:#123524;border:1px solid #2a7a52;border-radius:999px;padding:2px 9px;margin:2px 4px 2px 0;font-size:13px}
+.typechip{display:inline-block;background:#2a1a4d;border:1px solid #8b5cf6;border-radius:999px;padding:2px 9px;margin:2px 4px 2px 0;font-size:13px;font-weight:700}
+.stalechip{background:#5c1e1e;border-color:#e74c3c}.soonchip{background:#5c4a08;border-color:#fbbf24}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:150px}
+.checkline{display:flex;gap:10px;align-items:flex-start;margin:10px 0}.checkline input{width:auto;margin-top:5px}
+fieldset{border:1px solid rgba(103,232,249,.35);border-radius:14px;margin:14px 0;padding:12px 14px}
+legend{font-weight:750;padding:0 6px}
+.xgo-diagram{background:rgba(3,12,24,.72);border:1px solid rgba(103,232,249,.4);border-radius:16px;padding:14px;margin:14px 0}
+.xgo-diagram svg{width:100%;height:auto;display:block}
+.xgo-diagram figcaption{font-size:13px;opacity:.92;margin-top:8px}
+footer{color:#93aec4;font-size:14px;margin-top:22px;text-align:center}
+@media(max-width:520px){.rail{width:58px;flex-basis:58px}.rail button{width:46px}main{padding:14px 12px 40px}h1{font-size:25px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head>
+<body>
+<nav class="rail" aria-label="Main sections">
+<button data-go="add" class="active" aria-label="Add a memory entry">🧠<br>Add</button>
+<button data-go="entries" aria-label="Memory entries search and filter">📓<br>Entries</button>
+<button data-go="review" aria-label="Review stale entries and summary">🔍<br>Review</button>
+<button data-go="guide" aria-label="Guide picture guide quiz and checklist">📖<br>Guide</button>
+<button data-go="data" aria-label="Export context pack and backup data">💾<br>Data</button>
+<button data-go="about" aria-label="About and honest limits">ℹ️<br>About</button>
+</nav>
+<main>
+<header>
+<img class="xgo-watermark" src="data:image/webp;base64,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" alt="" aria-hidden="true">
+<div><span class="badge">v1000.0</span><span class="badge">A$20/month</span><span class="badge">By Joel Garland</span><span class="badge">Preview only</span></div>
+<h1>Xgo Agent Memory Notebook</h1>
+<p class="sub">Design what an AI agent should remember — facts, preferences, decisions and tasks — then export a tidy markdown context pack you paste in yourself.</p>
+<p class="small muted">Header picture: AI-generated illustration (glowing memory notebook in a nebula). It is decoration, not a photo of a real product.</p>
+<section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
+
+<section id="add" class="active" aria-label="Add a memory entry">
+<h2>🧠 Add a memory entry</h2>
+<div class="dangerbox" role="note"><strong>Never store passwords or secrets here.</strong> No passwords, API keys, tokens, private keys, card numbers or recovery codes — ever. This notebook blocks obvious secret patterns (like a password or API key written with an equals sign) and refuses to save them, but no checker catches everything. Keep secrets in a proper password manager.</div>
+<p class="muted">One clear memory per entry works best: short title, one or two sentences, tags, importance, and a review date so it does not go stale quietly.</p>
+<label for="title">Title</label>
+<input id="title" placeholder="e.g. Prefers short answers first" autocomplete="off">
+<div class="row">
+<div><label for="type">Memory type</label>
+<select id="type" aria-label="Memory type">
+<option value="fact">Fact — something true</option>
+<option value="preference">Preference — how they like it</option>
+<option value="decision">Decision — what was agreed</option>
+<option value="task">Task — something to do / follow up</option>
+</select></div>
+<div><label for="importance">Importance (1–5)</label>
+<select id="importance" aria-label="Importance from 1 to 5">
+<option value="1">1 — nice to know</option><option value="2">2 — low</option>
+<option value="3" selected>3 — normal</option><option value="4">4 — important</option>
+<option value="5">5 — always remember</option>
+</select></div>
+<div><label for="reviewDate">Expiry / review date (optional)</label>
+<input id="reviewDate" type="date" aria-label="Expiry or review date"></div>
+</div>
+<label for="tags">Tags (comma separated)</label>
+<input id="tags" placeholder="e.g. work, style, family" autocomplete="off">
+<label for="body">Memory detail</label>
+<textarea id="body" placeholder="e.g. Always give the short answer first, then detail only if asked. Checked 28 Dec 2026."></textarea>
+<div id="secretWarn" class="dangerbox" role="alert" aria-live="polite" hidden></div>
+<button id="saveBtn" class="btn" aria-label="Save this memory entry on this device">Save entry</button>
+<button id="sampleBtn" class="btn secondary" aria-label="Load sample memory entries">Load sample entries</button>
+<button id="clearDraftBtn" class="btn secondary" aria-label="Clear the current draft">Clear draft</button>
+<p id="addStatus" class="muted" role="status" aria-live="polite"></p>
+</section>
+
+<section id="entries" aria-label="Memory entries">
+<h2>📓 Memory entries</h2>
+<p class="muted">Saved only in localStorage on this device/browser. Clearing browser data can delete them — export a backup in Data.</p>
+<label for="search">Search entries (title, detail or tag)</label>
+<input id="search" placeholder="Search…" autocomplete="off">
+<div class="row">
+<div><label for="filterType">Filter by type</label>
+<select id="filterType" aria-label="Filter by memory type">
+<option value="all">All types</option><option value="fact">Fact</option>
+<option value="preference">Preference</option><option value="decision">Decision</option><option value="task">Task</option>
+</select></div>
+<div><label for="filterImportance">Minimum importance</label>
+<select id="filterImportance" aria-label="Minimum importance">
+<option value="1">1 and up</option><option value="3">3 and up</option>
+<option value="4">4 and up</option><option value="5">5 only</option>
+</select></div>
+</div>
+<p id="entriesCount" class="muted" role="status" aria-live="polite"></p>
+<div id="entriesList"></div>
+</section>
+
+<section id="review" aria-label="Review and summary">
+<h2>🔍 Review — stale-entry finder &amp; summary</h2>
+<p>Memory goes stale: facts change, tasks finish, decisions get replaced. An entry is flagged <strong>stale</strong> when its review date has passed, or when it has no review date and has not been touched for over 90 days. <strong>Due soon</strong> means review within 14 days.</p>
+<button id="reviewBtn" class="btn" aria-label="Find stale entries and summarise the notebook">Find stale entries</button>
+<div class="stats" aria-label="Notebook summary">
+<div class="statbox"><div class="stat" id="statTotal">0</div><div class="muted">entries</div></div>
+<div class="statbox"><div class="stat" id="statStale">0</div><div class="muted">stale</div></div>
+<div class="statbox"><div class="stat" id="statSoon">0</div><div class="muted">due soon</div></div>
+<div class="statbox"><div class="stat" id="statTop">0</div><div class="muted">importance 5</div></div>
+</div>
+<p id="summaryText" class="muted" role="status" aria-live="polite"></p>
+<div id="staleList"></div>
+</section>
+
+<section id="guide" aria-label="Guide">
+<h2>📖 Guide — step by step</h2>
+<ol>
+<li><strong>Add entries:</strong> one memory per entry — fact, preference, decision or task — with tags, importance and a review date. Never a password or secret.</li>
+<li><strong>Search &amp; filter:</strong> find entries by words, type or importance in Entries; load one to edit it.</li>
+<li><strong>Review:</strong> run the stale-entry finder, then update, re-date or delete anything out of date.</li>
+<li><strong>Export &amp; paste:</strong> build the markdown context pack in Data, copy it, and paste it into your AI chat or agent yourself.</li>
+</ol>
+<figure class="xgo-diagram">
+<figcaption><strong>How it works — picture guide</strong></figcaption>
+<svg viewBox="0 0 760 190" role="img" aria-label="Picture guide: add entries, tag and rate, review stale entries, export context pack">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#164e63"/><stop offset="1" stop-color="#4c1d95"/></linearGradient></defs>
+<g font-family="system-ui,sans-serif" fill="#f8fbff" text-anchor="middle">
+<g><rect x="10" y="35" width="160" height="105" rx="16" fill="url(#g1)" stroke="#67e8f9"/><circle cx="90" cy="62" r="17" fill="#fbbf24"/><text x="90" y="68" font-size="17" font-weight="800" fill="#111827">1</text><text x="90" y="98" font-size="16" font-weight="700">🧠 Add entries</text><text x="90" y="120" font-size="12.5" fill="#c7d8ea">fact / preference /</text><text x="90" y="136" font-size="12.5" fill="#c7d8ea">decision / task</text></g>
+<line x1="174" y1="88" x2="202" y2="88" stroke="#fbbf24" stroke-width="3" marker-end="url(#arr)"/>
+<g><rect x="208" y="35" width="160" height="105" rx="16" fill="url(#g1)" stroke="#67e8f9"/><circle cx="288" cy="62" r="17" fill="#fbbf24"/><text x="288" y="68" font-size="17" font-weight="800" fill="#111827">2</text><text x="288" y="98" font-size="16" font-weight="700">🏷️ Tag &amp; rate</text><text x="288" y="120" font-size="12.5" fill="#c7d8ea">importance 1–5 +</text><text x="288" y="136" font-size="12.5" fill="#c7d8ea">review date</text></g>
+<line x1="372" y1="88" x2="400" y2="88" stroke="#fbbf24" stroke-width="3" marker-end="url(#arr)"/>
+<g><rect x="406" y="35" width="160" height="105" rx="16" fill="url(#g1)" stroke="#67e8f9"/><circle cx="486" cy="62" r="17" fill="#fbbf24"/><text x="486" y="68" font-size="17" font-weight="800" fill="#111827">3</text><text x="486" y="98" font-size="16" font-weight="700">🔍 Review stale</text><text x="486" y="120" font-size="12.5" fill="#c7d8ea">update, re-date</text><text x="486" y="136" font-size="12.5" fill="#c7d8ea">or delete</text></g>
+<line x1="570" y1="88" x2="598" y2="88" stroke="#fbbf24" stroke-width="3" marker-end="url(#arr)"/>
+<g><rect x="604" y="35" width="146" height="105" rx="16" fill="url(#g1)" stroke="#67e8f9"/><circle cx="677" cy="62" r="17" fill="#fbbf24"/><text x="677" y="68" font-size="17" font-weight="800" fill="#111827">4</text><text x="677" y="98" font-size="16" font-weight="700">📋 Export pack</text><text x="677" y="120" font-size="12.5" fill="#c7d8ea">markdown you</text><text x="677" y="136" font-size="12.5" fill="#c7d8ea">paste yourself</text></g>
+</g></svg>
+<figcaption>Honest caption: this is a local notebook only. It does not connect to any AI or agent, has no cloud sync, and cannot make an AI remember anything by itself — you copy the exported context pack and paste it where you want it used.</figcaption>
+</figure>
+
+<h3>Memory types explained</h3>
+<figure class="xgo-diagram">
+<figcaption><strong>The four memory types</strong></figcaption>
+<svg viewBox="0 0 760 170" role="img" aria-label="Diagram of four memory types: fact, preference, decision, task">
+<defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#134e4a"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+<g font-family="system-ui,sans-serif" fill="#f8fbff" text-anchor="middle">
+<g><rect x="10" y="25" width="175" height="120" rx="16" fill="url(#g2)" stroke="#5eead4"/><text x="97" y="58" font-size="17" font-weight="800">📌 Fact</text><text x="97" y="84" font-size="12.5" fill="#c7d8ea">something true</text><text x="97" y="104" font-size="12.5" fill="#c7d8ea">“Lives in Brisbane”</text><text x="97" y="126" font-size="12.5" fill="#fbbf24">review when it changes</text></g>
+<g><rect x="200" y="25" width="175" height="120" rx="16" fill="url(#g2)" stroke="#5eead4"/><text x="287" y="58" font-size="17" font-weight="800">💛 Preference</text><text x="287" y="84" font-size="12.5" fill="#c7d8ea">how they like it</text><text x="287" y="104" font-size="12.5" fill="#c7d8ea">“Short answers first”</text><text x="287" y="126" font-size="12.5" fill="#fbbf24">rarely expires</text></g>
+<g><rect x="390" y="25" width="175" height="120" rx="16" fill="url(#g2)" stroke="#5eead4"/><text x="477" y="58" font-size="17" font-weight="800">⚖️ Decision</text><text x="477" y="84" font-size="12.5" fill="#c7d8ea">what was agreed</text><text x="477" y="104" font-size="12.5" fill="#c7d8ea">“Ship v2 in March”</text><text x="477" y="126" font-size="12.5" fill="#fbbf24">date + who agreed</text></g>
+<g><rect x="580" y="25" width="170" height="120" rx="16" fill="url(#g2)" stroke="#5eead4"/><text x="665" y="58" font-size="17" font-weight="800">✅ Task</text><text x="665" y="84" font-size="12.5" fill="#c7d8ea">to do / follow up</text><text x="665" y="104" font-size="12.5" fill="#c7d8ea">“Book the venue”</text><text x="665" y="126" font-size="12.5" fill="#fbbf24">expiry date helps</text></g>
+</g></svg>
+<figcaption>Rule of thumb: if it can become wrong, give it a review date. If it must never be written down (a password or key), it does not belong in memory at all.</figcaption>
+</figure>
+
+<h3>Privacy guidance</h3>
+<ul>
+<li><strong>Never store passwords/secrets:</strong> no passwords, API keys, tokens, private keys, seed phrases, card numbers or recovery codes. This app warns and blocks obvious patterns, but it cannot catch every disguised secret — you are the real guard.</li>
+<li>Write memories you would be comfortable pasting into a chat: the context pack goes wherever you paste it.</li>
+<li>Keep other people's private details out unless they agreed; prefer “prefers email” over someone's full address or phone number.</li>
+<li>Entries stay in localStorage on this device/browser. Anyone with this unlocked device/browser profile may read them.</li>
+</ul>
+
+<h3>Quick quiz — good memory design</h3>
+<form id="quizForm" aria-label="Memory design quiz">
+<fieldset><legend>1. Where does a password belong?</legend>
+<label class="checkline"><input type="radio" name="q1" value="a"> In a fact entry, tagged “login”</label>
+<label class="checkline"><input type="radio" name="q1" value="b"> In a proper password manager — never in agent memory</label>
+<label class="checkline"><input type="radio" name="q1" value="c"> In the context pack so the AI can log in</label></fieldset>
+<fieldset><legend>2. “Always give short answers first” is which type?</legend>
+<label class="checkline"><input type="radio" name="q2" value="a"> Preference</label>
+<label class="checkline"><input type="radio" name="q2" value="b"> Task</label>
+<label class="checkline"><input type="radio" name="q2" value="c"> Fact</label></fieldset>
+<fieldset><legend>3. Why give entries a review date?</legend>
+<label class="checkline"><input type="radio" name="q3" value="a"> It makes the export longer</label>
+<label class="checkline"><input type="radio" name="q3" value="b"> So stale facts get checked instead of trusted forever</label>
+<label class="checkline"><input type="radio" name="q3" value="c"> The AI requires one</label></fieldset>
+<fieldset><legend>4. How does the context pack reach an AI?</legend>
+<label class="checkline"><input type="radio" name="q4" value="a"> This app syncs it to the cloud</label>
+<label class="checkline"><input type="radio" name="q4" value="b"> The agent reads this page automatically</label>
+<label class="checkline"><input type="radio" name="q4" value="c"> You copy it and paste it in yourself</label></fieldset>
+<fieldset><legend>5. A task entry is finished. Best move?</legend>
+<label class="checkline"><input type="radio" name="q5" value="a"> Delete it or update it, so it stops being exported</label>
+<label class="checkline"><input type="radio" name="q5" value="b"> Raise its importance to 5</label>
+<label class="checkline"><input type="radio" name="q5" value="c"> Add more tags</label></fieldset>
+<button type="button" id="quizBtn" class="btn" aria-label="Check quiz answers">Check answers</button>
+<p id="quizResult" class="muted" role="status" aria-live="polite"></p>
+</form>
+
+<h3>Notebook checklist</h3>
+<div id="checklist" aria-label="Memory notebook checklist">
+<label class="checkline"><input type="checkbox" class="checkItem"> Every entry is one clear memory, not a whole conversation</label>
+<label class="checkline"><input type="checkbox" class="checkItem"> No passwords, keys, tokens or card numbers anywhere</label>
+<label class="checkline"><input type="checkbox" class="checkItem"> Facts and tasks have review/expiry dates</label>
+<label class="checkline"><input type="checkbox" class="checkItem"> Importance 5 is rare — only true always-remember items</label>
+<label class="checkline"><input type="checkbox" class="checkItem"> Stale entries reviewed this month</label>
+<label class="checkline"><input type="checkbox" class="checkItem"> JSON backup exported somewhere safe</label>
+</div>
+<p id="checkResult" class="muted" role="status" aria-live="polite"></p>
+</section>
+
+<section id="data" aria-label="Export and backup">
+<h2>💾 Data — context pack &amp; backup</h2>
+<p>Build a markdown <strong>context pack</strong> grouped by type (most important first), then copy or download it and paste it into your AI chat or agent yourself. This app sends nothing anywhere.</p>
+<label class="checkline"><input type="checkbox" id="includeStale"> Include stale entries in the context pack (off by default)</label>
+<button id="packBtn" class="btn" aria-label="Build the markdown context pack">Build context pack</button>
+<button id="copyPackBtn" class="btn secondary" aria-label="Copy the context pack">Copy pack</button>
+<button id="exportMdBtn" class="btn secondary" aria-label="Download the context pack as markdown">Export .md</button>
+<label for="packText">Markdown context pack</label>
+<textarea id="packText" class="tall" placeholder="Tap Build context pack — the markdown will appear here for copying." aria-label="Markdown context pack text"></textarea>
+<h3>Backup</h3>
+<button id="exportJsonBtn" class="btn secondary" aria-label="Export all entries as JSON backup">Export JSON</button>
+<label for="importFile">Import JSON backup (entries containing obvious secrets are skipped)</label>
+<input id="importFile" type="file" accept="application/json,.json" aria-label="Choose a JSON backup file to import">
+<button id="clearAllBtn" class="btn danger" aria-label="Delete all memory entries">Delete all entries</button>
+<p id="dataStatus" class="muted" role="status" aria-live="polite"></p>
+</section>
+
+<section id="about" aria-label="About and honest limits">
+<h2>ℹ️ About &amp; honest limits</h2>
+<ul>
+<li><strong>Original educational app</strong> by Joel Garland / Xgo for designing AI-agent memory on paper first. No copied code.</li>
+<li><strong>Local notebook only:</strong> it does not connect to any AI or agent, has no cloud sync, no account, no tracking and no network calls in this page. You paste the exported context pack yourself; whether an AI keeps or uses it is up to that service.</li>
+<li><strong>Secret blocking is a seatbelt, not a vault:</strong> obvious patterns (password or API key assignments, bearer tokens, private-key blocks, common key shapes) are warned about and blocked from saving/importing, but disguised secrets can slip past any pattern list. Never store passwords/secrets here.</li>
+<li>Entries are stored in localStorage on this device/browser only. Clearing browser/site data can delete them — export JSON backups.</li>
+<li>Stale flags are simple date rules (review date passed, or untouched 90+ days with no review date), not a judgement that a memory is wrong.</li>
+<li>Preview before going live: moelzy checks this local preview first; nothing is published until he approves.</li>
+</ul>
+<p><span class="badge">Xgo Agent Memory Notebook</span><span class="badge">v1000.0</span><span class="badge">A$20/month</span><span class="badge">By Joel Garland</span></p>
+<p class="muted">Ask first to code: open an issue, pull request only, at least one approval from moelzy, moelzy merges himself. All Rights Reserved.</p>
+</section>
+
+<footer>Xgo Agent Memory Notebook v1000.0 · A$20/month · By Joel Garland · Preview only — not published.<br>Local notebook only — no AI connection, no cloud sync. Never store passwords or secrets.</footer>
+</main>
+<script>
+/*LOGIC-START*/
+var TYPES=['fact','preference','decision','task'];
+var TYPE_LABELS={fact:'Facts',preference:'Preferences',decision:'Decisions',task:'Tasks'};
+function cleanTags(v){var arr=Array.isArray(v)?v:String(v||'').split(',');var out=[],seen={};arr.forEach(function(t){t=String(t||'').trim().toLowerCase().replace(/\s+/g,' ');if(t&&!seen[t]){seen[t]=1;out.push(t.slice(0,40))}});return out.slice(0,12)}
+function slugify(s){return String(s||'memory').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60)||'memory'}
+function clampImportance(v){var n=parseInt(v,10);if(isNaN(n))return 3;return Math.max(1,Math.min(5,n))}
+function validType(t){t=String(t||'').toLowerCase().trim();return TYPES.indexOf(t)>=0?t:'fact'}
+function validDateStr(s){s=String(s||'').trim();if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return '';var d=new Date(s+'T00:00:00Z');return isNaN(d.getTime())?'':s}
+function detectSecrets(text){
+ var s=String(text||'');var hits=[];
+ var rules=[
+  [/pass(word|wd|phrase)?\s*[:=]\s*\S+/i,'password assignment'],
+  [/\bapi[\s_-]?key\s*[:=]\s*\S+/i,'API key assignment'],
+  [/\b(secret|access[\s_-]?token|auth[\s_-]?token|refresh[\s_-]?token|private[\s_-]?key)\s*[:=]\s*\S+/i,'secret/token assignment'],
+  [/\bbearer\s+[A-Za-z0-9._~+\/-]{10,}/i,'bearer token'],
+  [/-----BEGIN [A-Z ]*PRIVATE KEY-----/,'private key block'],
+  [/\bsk-[A-Za-z0-9_-]{16,}\b/,'API key shape (sk-…)'],
+  [/\bgh[pousr]_[A-Za-z0-9]{20,}\b/,'GitHub token shape'],
+  [/\bAKIA[0-9A-Z]{16}\b/,'AWS access key shape'],
+  [/\bxox[baprs]-[A-Za-z0-9-]{10,}\b/,'Slack token shape'],
+  [/\b\d{4}[ -]\d{4}[ -]\d{4}[ -]\d{4}\b/,'card-number shape']
+ ];
+ rules.forEach(function(r){if(r[0].test(s)&&hits.indexOf(r[1])<0)hits.push(r[1])});
+ return hits;
+}
+function hasSecret(text){return detectSecrets(text).length>0}
+function cleanEntry(n){
+ if(!n||typeof n!=='object')return null;
+ var title=String(n.title||'').trim().slice(0,140);
+ var body=String(n.body||'').trim().slice(0,4000);
+ if(!title&&!body)return null;
+ return{id:String(n.id||'').slice(0,64)||('m'+Math.random().toString(36).slice(2,10)),
+  title:title||'Untitled memory',body:body,type:validType(n.type),
+  tags:cleanTags(n.tags),importance:clampImportance(n.importance),
+  reviewDate:validDateStr(n.reviewDate),
+  created:String(n.created||''),updated:String(n.updated||n.created||'')};
+}
+function cleanEntries(v){if(!Array.isArray(v))return[];var out=[],seen={};v.forEach(function(n){var e=cleanEntry(n);if(e&&!seen[e.id]){seen[e.id]=1;out.push(e)}});return out}
+function entryText(e){return (e.title||'')+' '+(e.body||'')+' '+(e.tags||[]).join(' ')}
+function searchEntries(list,q){q=String(q||'').trim().toLowerCase();if(!q)return list.slice();return list.filter(function(e){return entryText(e).toLowerCase().indexOf(q)>=0})}
+function filterEntries(list,q,type,minImportance){
+ var out=searchEntries(list,q);
+ if(type&&type!=='all')out=out.filter(function(e){return e.type===validType(type)});
+ var min=clampImportance(minImportance||1);
+ return out.filter(function(e){return e.importance>=min});
+}
+function sortEntries(list){return list.slice().sort(function(a,b){if(b.importance!==a.importance)return b.importance-a.importance;return String(b.updated||b.created).localeCompare(String(a.updated||a.created))})}
+function dayMs(s){var d=new Date(String(s||'').slice(0,10)+'T00:00:00Z');return isNaN(d.getTime())?null:d.getTime()}
+function daysUntil(dateStr,todayStr){var a=dayMs(dateStr),b=dayMs(todayStr);if(a===null||b===null)return null;return Math.round((a-b)/86400000)}
+function ageDays(e,todayStr){var d=daysUntil(todayStr,String(e.updated||e.created||'').slice(0,10));return d===null?null:d}
+function staleReason(e,todayStr){
+ if(e.reviewDate){var d=daysUntil(e.reviewDate,todayStr);if(d!==null&&d<0)return 'review date passed '+(-d)+' day(s) ago';return ''}
+ var age=ageDays(e,todayStr);
+ if(age!==null&&age>90)return 'no review date and untouched for '+age+' days';
+ return '';
+}
+function isStale(e,todayStr){return staleReason(e,todayStr)!==''}
+function isDueSoon(e,todayStr){if(!e.reviewDate)return false;var d=daysUntil(e.reviewDate,todayStr);return d!==null&&d>=0&&d<=14}
+function staleEntries(list,todayStr){return sortEntries(list.filter(function(e){return isStale(e,todayStr)}))}
+function summarise(list,todayStr){
+ var byType={fact:0,preference:0,decision:0,task:0};var tags={};var top=0,stale=0,soon=0,impSum=0;
+ list.forEach(function(e){byType[validType(e.type)]++;impSum+=e.importance;if(e.importance===5)top++;if(isStale(e,todayStr))stale++;if(isDueSoon(e,todayStr))soon++;(e.tags||[]).forEach(function(t){tags[t]=(tags[t]||0)+1})});
+ var topTags=Object.keys(tags).sort(function(a,b){return tags[b]-tags[a]||a.localeCompare(b)}).slice(0,5);
+ return{total:list.length,byType:byType,stale:stale,dueSoon:soon,topImportance:top,
+  averageImportance:list.length?Math.round(impSum/list.length*10)/10:0,topTags:topTags};
+}
+function summaryLine(list,todayStr){
+ var s=summarise(list,todayStr);
+ if(!s.total)return 'No entries yet. Add one in Add, or load the sample entries.';
+ return s.total+' entr'+(s.total===1?'y':'ies')+': '+s.byType.fact+' fact(s), '+s.byType.preference+' preference(s), '
+  +s.byType.decision+' decision(s), '+s.byType.task+' task(s). Average importance '+s.averageImportance+'/5. '
+  +s.stale+' stale, '+s.dueSoon+' due for review within 14 days.'
+  +(s.topTags.length?' Top tags: '+s.topTags.join(', ')+'.':'');
+}
+function stars(n){n=clampImportance(n);var out='';for(var i=0;i<n;i++)out+='★';for(var j=n;j<5;j++)out+='☆';return out}
+function entryToMarkdown(e){
+ var meta='importance '+e.importance+'/5'+(e.tags&&e.tags.length?'; tags: '+e.tags.join(', '):'')+(e.reviewDate?'; review by '+e.reviewDate:'');
+ return '- **'+e.title+'** ('+meta+')'+(e.body?'\n  '+e.body.replace(/\n/g,'\n  '):'');
+}
+function contextPack(list,opts){
+ opts=opts||{};var today=opts.today||'';var includeStale=!!opts.includeStale;
+ var usable=sortEntries(list.filter(function(e){return includeStale||!today||!isStale(e,today)}));
+ var skipped=list.length-usable.length;
+ var lines=['# Agent memory context pack','',
+  'Use these remembered details when helping. If something here conflicts with what I say now, what I say now wins — and please point out the conflict.',''];
+ if(!usable.length){lines.push('_No memory entries yet._')}
+ TYPES.forEach(function(t){
+  var group=usable.filter(function(e){return e.type===t});
+  if(!group.length)return;
+  lines.push('## '+TYPE_LABELS[t],'');
+  group.forEach(function(e){lines.push(entryToMarkdown(e))});
+  lines.push('');
+ });
+ lines.push('---','Exported from Xgo Agent Memory Notebook (local notebook; pasted in by the user). '
+  +usable.length+' entr'+(usable.length===1?'y':'ies')+' included'
+  +(skipped?', '+skipped+' stale entr'+(skipped===1?'y':'ies')+' left out':'')+'.');
+ return lines.join('\n');
+}
+function sampleEntries(todayStr){
+ var soon='';var t=dayMs(todayStr);
+ if(t!==null)soon=new Date(t+30*86400000).toISOString().slice(0,10);
+ var past='';if(t!==null)past=new Date(t-10*86400000).toISOString().slice(0,10);
+ return cleanEntries([
+  {id:'sample-1',title:'Prefers short answers first',type:'preference',importance:5,tags:['style'],reviewDate:'',created:todayStr,updated:todayStr,body:'Give the short answer first, then detail only if asked. Plain English, Australian spelling.'},
+  {id:'sample-2',title:'Lives near the coast, Brisbane time',type:'fact',importance:3,tags:['home','timezone'],reviewDate:soon,created:todayStr,updated:todayStr,body:'Use Australia/Brisbane time for plans and reminders. Re-check if they mention moving.'},
+  {id:'sample-3',title:'Demo-only products, honest limits',type:'decision',importance:4,tags:['work','products'],reviewDate:soon,created:todayStr,updated:todayStr,body:'Agreed: everything sold must be real with honest demo limits — no fake live-money or tracking claims.'},
+  {id:'sample-4',title:'Review the notebook monthly',type:'task',importance:2,tags:['memory','routine'],reviewDate:past,created:todayStr,updated:todayStr,body:'Run the stale-entry finder, update or delete out-of-date memories, export a fresh JSON backup. (Sample: deliberately past its review date so the stale finder has something to show.)'}
+ ]);
+}
+function parseImport(text){
+ var data=JSON.parse(String(text||''));
+ var arr=Array.isArray(data)?data:(data&&Array.isArray(data.entries)?data.entries:null);
+ if(!arr)throw new Error('not a backup');
+ var cleaned=cleanEntries(arr);var kept=[],skippedSecrets=0;
+ cleaned.forEach(function(e){if(hasSecret(e.title+' '+e.body))skippedSecrets++;else kept.push(e)});
+ return{entries:kept,skippedSecrets:skippedSecrets,total:cleaned.length};
+}
+function excerpt(s,n){s=String(s||'');n=n||180;return s.length>n?s.slice(0,n-1)+'…':s}
+var QUIZ_ANSWERS={q1:'b',q2:'a',q3:'b',q4:'c',q5:'a'};
+function quizScore(answers){var score=0,total=Object.keys(QUIZ_ANSWERS).length;Object.keys(QUIZ_ANSWERS).forEach(function(k){if(answers&&answers[k]===QUIZ_ANSWERS[k])score++});return{score:score,total:total}}
+function checklistScore(checked,total){checked=Math.max(0,parseInt(checked,10)||0);total=Math.max(0,parseInt(total,10)||0);return{checked:Math.min(checked,total),total:total,percent:total?Math.round(Math.min(checked,total)/total*100):0}}
+/*LOGIC-END*/
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function todayStr(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+var KEY='xgo-agent-memory-notebook-v1';
+var entries=[];try{entries=cleanEntries(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){entries=[]}
+var editingId='';
+function save(){try{localStorage.setItem(KEY,JSON.stringify(entries))}catch(e){}}
+document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){
+ document.querySelectorAll('[data-go]').forEach(function(x){x.classList.toggle('active',x===b)});
+ document.querySelectorAll('section').forEach(function(s){s.classList.toggle('active',s.id===b.dataset.go)});
+ if(b.dataset.go==='review')renderReview();
+})});
+function checkSecretsLive(){
+ var hits=detectSecrets($('title').value+' '+$('body').value);
+ var box=$('secretWarn');
+ if(hits.length){box.hidden=false;box.innerHTML='<strong>⚠️ Blocked — that looks like a secret</strong> ('+esc(hits.join(', '))+'). Never store passwords or secrets in agent memory. Remove it and use a proper password manager instead. This entry will not save while that pattern is present.'}
+ else{box.hidden=true;box.textContent=''}
+ return hits;
+}
+['title','body'].forEach(function(id){$(id).addEventListener('input',checkSecretsLive)});
+$('saveBtn').addEventListener('click',function(){
+ if(checkSecretsLive().length){$('addStatus').textContent='Not saved: remove the secret-looking text first. Passwords and keys belong in a password manager, never in memory.';return}
+ var now=new Date().toISOString();
+ var draft=cleanEntry({id:editingId||('m'+Date.now().toString(36)),title:$('title').value,body:$('body').value,type:$('type').value,importance:$('importance').value,tags:$('tags').value,reviewDate:$('reviewDate').value,created:now,updated:now});
+ if(!draft){$('addStatus').textContent='Add a title or some detail first.';return}
+ var existing=entries.find(function(e){return e.id===draft.id});
+ if(existing){draft.created=existing.created||now;entries=entries.map(function(e){return e.id===draft.id?draft:e})}else{entries.unshift(draft)}
+ save();renderEntries();editingId=draft.id;
+ $('addStatus').textContent='Saved “'+draft.title+'” ('+draft.type+', importance '+draft.importance+'/5) on this device. Find it in Entries.';
+});
+$('sampleBtn').addEventListener('click',function(){
+ var samples=sampleEntries(todayStr());var before=entries.length;
+ entries=cleanEntries(samples.concat(entries));save();renderEntries();
+ $('addStatus').textContent='Sample entries loaded ('+(entries.length-before)+' new, '+entries.length+' total). One is deliberately stale — see Review. Edit or delete them freely.';
+});
+$('clearDraftBtn').addEventListener('click',function(){
+ ['title','tags','body'].forEach(function(id){$(id).value=''});$('reviewDate').value='';editingId='';checkSecretsLive();
+ $('addStatus').textContent='Draft cleared. Saved entries were not changed.';
+});
+function entryCard(e,showReason){
+ var today=todayStr();var reason=staleReason(e,today);var soon=isDueSoon(e,today);
+ return '<article class="card"><h3>'+esc(e.title)+'</h3>'
+ +'<p><span class="typechip">'+esc(e.type)+'</span><span class="typechip" aria-label="Importance '+e.importance+' of 5">'+stars(e.importance)+' '+e.importance+'/5</span>'
+ +(reason?'<span class="typechip stalechip">stale</span>':soon?'<span class="typechip soonchip">review due soon</span>':'')
+ +(e.reviewDate?'<span class="typechip">review by '+esc(e.reviewDate)+'</span>':'<span class="typechip">no review date</span>')+'</p>'
+ +(e.tags.length?'<p>'+e.tags.map(function(t){return '<span class="tag">'+esc(t)+'</span>'}).join('')+'</p>':'')
+ +(e.body?'<p>'+esc(excerpt(e.body,260))+'</p>':'')
+ +(showReason&&reason?'<p class="muted small">Why stale: '+esc(reason)+'.</p>':'')
+ +'<button class="btn secondary" data-act="load" data-id="'+esc(e.id)+'" aria-label="Load entry '+esc(e.title)+' for editing">Load / edit</button>'
+ +'<button class="btn danger" data-act="del" data-id="'+esc(e.id)+'" aria-label="Delete entry '+esc(e.title)+'">Delete</button></article>';
+}
+function wireCards(container,statusEl){
+ container.querySelectorAll('[data-act]').forEach(function(b){b.addEventListener('click',function(){
+  var e=entries.find(function(x){return x.id===b.dataset.id});if(!e)return;
+  if(b.dataset.act==='load'){
+   $('title').value=e.title;$('body').value=e.body;$('type').value=e.type;$('importance').value=String(e.importance);
+   $('tags').value=e.tags.join(', ');$('reviewDate').value=e.reviewDate||'';editingId=e.id;checkSecretsLive();
+   document.querySelector('[data-go="add"]').click();
+   $('addStatus').textContent='Loaded “'+e.title+'” for editing. Save entry updates it (and refreshes its date).';
+  }
+  if(b.dataset.act==='del'){
+   if(confirm('Delete “'+e.title+'”? This cannot be undone.')){
+    entries=entries.filter(function(x){return x.id!==e.id});if(editingId===e.id)editingId='';
+    save();renderEntries();renderReview();
+    if(statusEl)statusEl.textContent='Deleted “'+e.title+'”.';
+   }
+  }
+ })});
+}
+function renderEntries(){
+ var list=sortEntries(filterEntries(entries,$('search').value,$('filterType').value,$('filterImportance').value));
+ $('entriesCount').textContent=list.length+' of '+entries.length+' entr'+(entries.length===1?'y':'ies')+' shown.';
+ if(!list.length){$('entriesList').innerHTML='<div class="card">No entries match. Add one in Add, load the samples, or clear the search/filter.</div>';return}
+ $('entriesList').innerHTML=list.map(function(e){return entryCard(e,false)}).join('');
+ wireCards($('entriesList'),$('entriesCount'));
+}
+['search'].forEach(function(id){$(id).addEventListener('input',renderEntries)});
+['filterType','filterImportance'].forEach(function(id){$(id).addEventListener('change',renderEntries)});
+renderEntries();
+function renderReview(){
+ var today=todayStr();var s=summarise(entries,today);
+ $('statTotal').textContent=s.total;$('statStale').textContent=s.stale;
+ $('statSoon').textContent=s.dueSoon;$('statTop').textContent=s.topImportance;
+ $('summaryText').textContent=summaryLine(entries,today);
+ var stale=staleEntries(entries,today);
+ $('staleList').innerHTML=stale.length
+  ?'<h3>Stale entries to review ('+stale.length+')</h3>'+stale.map(function(e){return entryCard(e,true)}).join('')
+  :'<div class="okbox">✅ Nothing stale right now. Entries with a past review date, or untouched 90+ days with no review date, will appear here.</div>';
+ wireCards($('staleList'),$('summaryText'));
+}
+$('reviewBtn').addEventListener('click',renderReview);renderReview();
+function buildPack(){
+ var pack=contextPack(entries,{today:todayStr(),includeStale:$('includeStale').checked});
+ $('packText').value=pack;return pack;
+}
+$('packBtn').addEventListener('click',function(){
+ buildPack();
+ $('dataStatus').textContent=entries.length?'Context pack built from '+entries.length+' entr'+(entries.length===1?'y':'ies')+($('includeStale').checked?' (stale included).':' (stale left out).')+' Copy it and paste it into your AI yourself.':'No entries yet — the pack is an empty template. Add entries or load samples first.';
+});
+function copyText(text,statusEl){function done(){statusEl.textContent='Copied to clipboard — paste it into your AI chat or agent yourself.'}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){fallback()})}else fallback();function fallback(){var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){statusEl.textContent='Copy failed — select the pack text and copy manually.'}ta.remove()}}
+$('copyPackBtn').addEventListener('click',function(){if(!$('packText').value)buildPack();copyText($('packText').value,$('dataStatus'))});
+function download(name,text,type){var blob=new Blob([text],{type:type});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},400)}
+$('exportMdBtn').addEventListener('click',function(){if(!$('packText').value)buildPack();download('xgo-agent-memory-context-pack.md',$('packText').value,'text/markdown');$('dataStatus').textContent='Downloaded the markdown context pack.'});
+$('exportJsonBtn').addEventListener('click',function(){download('xgo-agent-memory-notebook.json',JSON.stringify({app:'Xgo Agent Memory Notebook',version:'v1000.0',entries:sortEntries(entries)},null,2),'application/json');$('dataStatus').textContent='Exported '+entries.length+' entr'+(entries.length===1?'y':'ies')+' as JSON backup.'});
+$('importFile').addEventListener('change',function(){
+ var f=$('importFile').files[0];if(!f)return;var r=new FileReader();
+ r.onload=function(){try{
+  var res=parseImport(String(r.result));
+  if(!res.entries.length)throw new Error('no valid entries');
+  var before=entries.length;entries=cleanEntries(res.entries.concat(entries));save();renderEntries();renderReview();
+  $('dataStatus').textContent='Imported backup: '+(entries.length-before)+' new entr'+(entries.length-before===1?'y':'ies')+' added, '+entries.length+' total.'
+   +(res.skippedSecrets?' '+res.skippedSecrets+' entr'+(res.skippedSecrets===1?'y was':'ies were')+' skipped because they contained obvious secret patterns — secrets never belong in memory.':'');
+ }catch(e){$('dataStatus').textContent='Import failed: that file is not a valid Xgo Agent Memory Notebook JSON backup.'}};
+ r.readAsText(f);
+});
+$('clearAllBtn').addEventListener('click',function(){
+ if(!entries.length){$('dataStatus').textContent='There are no entries to delete.';return}
+ if(confirm('Delete ALL '+entries.length+' memory entries on this device? Export a JSON backup first if unsure.')){
+  entries=[];editingId='';save();renderEntries();renderReview();$('packText').value='';
+  $('dataStatus').textContent='All entries deleted from this device.';
+ }
+});
+$('quizBtn').addEventListener('click',function(){
+ var answers={};['q1','q2','q3','q4','q5'].forEach(function(k){var el=document.querySelector('input[name="'+k+'"]:checked');answers[k]=el?el.value:''});
+ var r=quizScore(answers);
+ $('quizResult').textContent='You scored '+r.score+'/'+r.total+'. '
+  +(r.score===r.total?'Perfect — secrets in a password manager, review dates on facts/tasks, and you paste the pack yourself.':'Key ideas: never store passwords/secrets in memory, give facts/tasks review dates, delete finished tasks, and remember you paste the context pack yourself — this app connects to no AI.');
+});
+function renderChecklist(){
+ var items=document.querySelectorAll('.checkItem');var checked=0;
+ items.forEach(function(i){if(i.checked)checked++});
+ var r=checklistScore(checked,items.length);
+ $('checkResult').textContent='Checklist: '+r.checked+'/'+r.total+' done ('+r.percent+'%).'+(r.percent===100?' Notebook is in good shape — export a fresh backup.':'');
+}
+document.querySelectorAll('.checkItem').forEach(function(i){i.addEventListener('change',renderChecklist)});renderChecklist();
+</script>
+</body></html>
